@@ -1,0 +1,16 @@
+# built artifacts
+dist/
+build/
+coverage/
+
+# compiled files
+*.min.js
+*.bundle.js
+
+# temporary junk
+logs/
+*.log
+tmp/
+
+# vendor / 3rd-party
+vendor/
